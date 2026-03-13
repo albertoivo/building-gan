@@ -1,0 +1,10 @@
+torch
+torchvision
+matplotlib
+numpy
+jupyter
+nbconvert
+ipykernel
+tqdm
+scipy
+torchmetrics[image]

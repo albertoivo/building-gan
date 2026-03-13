@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data and models (common in GAN projects)
+data/
+datasets/
+checkpoints/
+*.pth
+*.h5
+*.ckpt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+*.log
